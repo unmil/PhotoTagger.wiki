@@ -1,7 +1,7 @@
-PhotoTagger
+[PhotoTagger](https://github.com/unmil/PhotoTagger/wiki/PhotoTagger)
 * Design Philosophy
 * Features
 * Functional Requirements
 
 Metadata Profiles
-* ScholarTags
+* [ScholarTags](https://github.com/unmil/PhotoTagger/wiki/ScholarTags)
