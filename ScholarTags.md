@@ -1,12 +1,13 @@
 This profile includes a set of precreated tags that can help researchers organize the photographs taken in archives and special collections libraries. These categories include:
 
-* Project
-* Institution
-* Collection
-* Folder
-* Box
-* Serial
-* Title
+* project
+* institution
+* collection
+* folder
+* box
+* serialNo
+* title
+* description
 
 In addition to these properties, other properties should be stored. For example,
 * creationTimeStamp
