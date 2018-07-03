@@ -3,5 +3,5 @@
 * Features
 * Functional Requirements
 
-Metadata Profiles
+[Metadata Profiles] (https://github.com/unmil/PhotoTagger/wiki/Metadata-profiles)
 * [ScholarTags](https://github.com/unmil/PhotoTagger/wiki/ScholarTags)
