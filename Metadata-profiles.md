@@ -4,5 +4,6 @@ In addition to the profile-specific metadata, images will share the following me
 
 * creationTimeStamp
 * geographicLocation
+* title
 * description
 * tags
