@@ -4,3 +4,5 @@ Tags for personal photographs, such as:
 * event
 * trip
 * season
+
+The profile also inherits all the properties listed in the Metadata profiles page, as all profiles share these tags.
