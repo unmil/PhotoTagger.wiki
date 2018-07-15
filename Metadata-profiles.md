@@ -2,8 +2,9 @@ Each image stored via PhotoTagger can be enriched with additional metadata selec
 
 In addition to the profile-specific metadata, images will share the following metadata:
 
-* creationTimeStamp
-* geographicLocation
+* timeStamp
+* latitude
+* longitude
 * title
 * description
 * tags
